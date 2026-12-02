@@ -11,4 +11,5 @@ My solutions for Advent of Code 2026, written in Python as I work through each p
 ## Structure
 
 * `day01/` : Day 1 solution
+* `day02/` : Day 2 solution
 * `.gitignore` : Keeps local IDE, cache, and input files out of Git
