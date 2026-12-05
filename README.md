@@ -12,4 +12,5 @@ My solutions for Advent of Code 2026, written in Python as I work through each p
 
 * `day01/` : Day 1 solution
 * `day02/` : Day 2 solution
+* `day03/` : Day 3 solution
 * `.gitignore` : Keeps local IDE, cache, and input files out of Git
